@@ -1,6 +1,6 @@
 cask "filefluss" do
-  version "1.8.1"
-  sha256 "1b7a6b4e3967e562678faef180b238c9b5ed692494788e485c1de2448da2ff1e"
+  version "1.8.2"
+  sha256 "aa0cb579c5ccee455b3c55e5be1ac8e2a7105568d9dea3762dc7eb260de9d13e"
 
   url "https://github.com/rana-gmbh/filefluss/releases/download/v#{version}/FileFluss-v#{version}.dmg"
   name "FileFluss"
